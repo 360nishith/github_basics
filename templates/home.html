@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Attendance Management System</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f5f8ff;
+    color:#333;
+}
+
+/* Navbar */
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    background:white;
+    padding:15px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+    z-index:1000;
+}
+
+.logo{
+    font-size:1.5rem;
+    font-weight:bold;
+    color:#2563eb;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#333;
+    font-weight:500;
+}
+
+/* Hero */
+.hero{
+    min-height:100vh;
+    background:linear-gradient(135deg,#2563eb,#06b6d4);
+    color:white;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:4rem;
+    margin-bottom:20px;
+}
+
+.hero p{
+    max-width:700px;
+    font-size:1.2rem;
+    line-height:1.8;
+}
+
+.btn{
+    margin-top:30px;
+    background:white;
+    color:#2563eb;
+    padding:15px 35px;
+    border-radius:50px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:translateY(-5px);
+}
+
+/* Sections */
+section{
+    padding:100px 10%;
+}
+
+.title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.title h2{
+    font-size:2.5rem;
+    color:#2563eb;
+}
+
+/* Features */
+.features{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h3{
+    margin:15px 0;
+}
+
+/* Stats */
+.stats{
+    background:#2563eb;
+    color:white;
+}
+
+.stats-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    text-align:center;
+    gap:30px;
+}
+
+.stat h1{
+    font-size:3rem;
+}
+
+/* Workflow */
+.steps{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.step{
+    background:white;
+    padding:25px;
+    border-left:5px solid #2563eb;
+    border-radius:10px;
+}
+
+/* Testimonials */
+.testimonials{
+    background:#eef4ff;
+}
+
+.review{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    margin-bottom:20px;
+}
+
+/* CTA */
+.cta{
+    background:linear-gradient(135deg,#2563eb,#06b6d4);
+    color:white;
+    text-align:center;
+}
+
+.cta h2{
+    font-size:3rem;
+}
+
+/* Footer */
+footer{
+    background:#111827;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+</style>
+
+</head>
+<body>
+
+<nav>
+    <div class="logo">AttendPro</div>
+    <ul>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#stats">Stats</a></li>
+        <li><a href="#workflow">Workflow</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="hero">
+    <h1>Smart Attendance Management</h1>
+    <p>
+        Simplify attendance tracking with a fast, secure,
+        and intelligent platform designed for schools,
+        colleges, and organizations.
+    </p>
+    <a href="/login" class="btn">Get Started</a>
+</section>
+
+<section id="features">
+    <div class="title">
+        <h2>Powerful Features</h2>
+    </div>
+
+```
+<div class="features">
+    <div class="card">
+        <h3>📸 Face Recognition</h3>
+        <p>Mark attendance automatically using AI.</p>
+    </div>
+
+    <div class="card">
+        <h3>📊 Analytics</h3>
+        <p>Detailed attendance reports and insights.</p>
+    </div>
+
+    <div class="card">
+        <h3>☁ Cloud Sync</h3>
+        <p>Access records from anywhere.</p>
+    </div>
+
+    <div class="card">
+        <h3>🔒 Secure</h3>
+        <p>Role-based authentication and protection.</p>
+    </div>
+</div>
+```
+
+</section>
+
+<section id="stats" class="stats">
+    <div class="title">
+        <h2 style="color:white;">System Statistics</h2>
+    </div>
+
+```
+<div class="stats-grid">
+    <div class="stat">
+        <h1>5000+</h1>
+        <p>Students</p>
+    </div>
+
+    <div class="stat">
+        <h1>98%</h1>
+        <p>Accuracy</p>
+    </div>
+
+    <div class="stat">
+        <h1>120+</h1>
+        <p>Institutions</p>
+    </div>
+
+    <div class="stat">
+        <h1>24/7</h1>
+        <p>Support</p>
+    </div>
+</div>
+```
+
+</section>
+
+<section id="workflow">
+    <div class="title">
+        <h2>How It Works</h2>
+    </div>
+
+```
+<div class="steps">
+    <div class="step">
+        <h3>1. Register Students</h3>
+        <p>Add students to the database.</p>
+    </div>
+
+    <div class="step">
+        <h3>2. Capture Attendance</h3>
+        <p>Use AI, QR code, or manual marking.</p>
+    </div>
+
+    <div class="step">
+        <h3>3. Generate Reports</h3>
+        <p>Download attendance reports instantly.</p>
+    </div>
+
+    <div class="step">
+        <h3>4. Monitor Performance</h3>
+        <p>Track trends and attendance percentages.</p>
+    </div>
+</div>
+```
+
+</section>
+
+<section class="testimonials">
+    <div class="title">
+        <h2>What Users Say</h2>
+    </div>
+
+```
+<div class="review">
+    ⭐⭐⭐⭐⭐ "The best attendance platform we've used."
+</div>
+
+<div class="review">
+    ⭐⭐⭐⭐⭐ "Reduced manual work by 90%."
+</div>
+
+<div class="review">
+    ⭐⭐⭐⭐⭐ "Easy integration with our college system."
+</div>
+```
+
+</section>
+
+<section class="cta" id="contact">
+    <h2>Ready to Transform Attendance?</h2>
+    <p>Join thousands of institutions already using AttendPro.</p>
+    <a href="/register" class="btn">Start Free</a>
+</section>
+
+<footer>
+    <p>© 2026 AttendPro | Flask Attendance Management System</p>
+</footer>
+
+</body>
+</html>

@@ -1,17 +1,18 @@
-from flask import Flask
-app=Flask(__name__)
+from flask import Flask, render_template
+
+app = Flask(__name__)
 
 @app.route("/")
 def home():
-    return"Hello World"
+    return render_template("home.html")
 
 @app.route("/abc")
 def abc():
-    return"This is the abc route"
+    return render_template("abc.html")
 
 @app.route("/<name>")
 def greet(name):
-    return f"hello,{name}!"
+    return render_template("greet.html", name=name)
 
-if __name__=="__main__":
+if __name__ == "__main__":
     app.run(debug=True)
